@@ -1,0 +1,1 @@
+{"errorMessage": "'Records'", "errorType": "KeyError", "requestId": "1e04ef58-4dac-4bf0-a1f7-2c3806b436bd", "stackTrace": ["  File \"/var/task/lambda_function.py\", line 8, in lambda_handler\n    for record in event['Records']:\n"]}
